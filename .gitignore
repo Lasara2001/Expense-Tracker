@@ -1,0 +1,28 @@
+# Node
+node_modules/
+**/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Env files
+
+# Build outputs
+frontend/build/
+**/dist/
+**/coverage/
+
+# Logs
+logs/
+*.log
+*.log.*
+
+# Editor/OS
+.idea/
+.DS_Store
+Thumbs.db
+
+# Misc
+*.local
+config.bat

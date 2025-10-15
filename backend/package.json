@@ -1,0 +1,31 @@
+{
+  "type": "module",
+  "name": "expense-tracker-backend",
+  "version": "1.0.0",
+  "description": "Backend API for expense tracker application",
+  "main": "server.js",
+  "scripts": {
+    "start": "node init && node server.js",
+    "dev": "node init && nodemon server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2",
+    "joi": "^17.13.3",
+    "mysql2": "^3.14.4"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  },
+  "keywords": [
+    "expense",
+    "tracker",
+    "api",
+    "node",
+    "mysql"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
